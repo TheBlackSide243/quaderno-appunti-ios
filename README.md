@@ -1,4 +1,21 @@
-# Quaderno Appunti
+<p align="center">
+  <img src="docs/readme/hero.svg" width="100%" alt="Quaderno Appunti: note a mano per iPhone e iPad">
+</p>
+
+<p align="center">
+  <img src="docs/readme/ticker.svg" width="100%" alt="SwiftUI · iPhone · iPad · Apple Pencil · PencilKit · PDF · iCloud Drive · ricerca nella scrittura">
+</p>
+
+<p align="center">
+  <a href="https://github.com/TheBlackSide243/quaderno-appunti-ios/releases/latest"><img alt="Quaderno%20Appunti" src="https://img.shields.io/github/v/release/TheBlackSide243/quaderno-appunti-ios?style=flat-square&label=Quaderno%20Appunti&labelColor=0b0c18&color=FDE047"></a>
+  <img alt="iPhone e iPad iOS 17+" src="https://img.shields.io/badge/iPhone%20e%20iPad-iOS%2017%2B-FDE047?style=flat-square&labelColor=0b0c18&logo=apple&logoColor=white">
+  <img alt="Apple Pencil PencilKit" src="https://img.shields.io/badge/Apple%20Pencil-PencilKit-FDE047?style=flat-square&labelColor=0b0c18">
+  <img alt="Italiano e inglese" src="https://img.shields.io/badge/lingue-IT%20%7C%20EN-FDE047?style=flat-square&labelColor=0b0c18">
+</p>
+
+<p align="center">
+  <a href="https://github.com/TheBlackSide243/quaderno-appunti-ios/releases/latest"><img src="docs/readme/btn-download.svg" width="270" alt="Download .ipa"></a>
+</p>
 
 App per iPhone e iPad (SwiftUI, iOS 17+) per prendere appunti a mano, nello stile dei quaderni
 digitali: Apple Pencil o dito, quaderni con copertina, PDF da annotare e ricerca nella scrittura.
@@ -147,3 +164,9 @@ salvata nei secret del repository.
 Le schermate qui sopra le fa `.github/workflows/screenshots.yml` (avvio manuale): compila per il
 simulatore e lancia `scripts/screenshots.sh`, che apre l'app con `-demo -screen <nome>` su un
 iPhone e un iPad con dei quaderni d'esempio.
+
+<p align="center"><img src="docs/readme/footer.svg" width="100%" alt=""></p>
+
+<p align="center">
+  <sub>Le altre mie app: <a href="https://github.com/TheBlackSide243"><b>github.com/TheBlackSide243</b></a> · <a href="https://link.tbsgaming.win">link.tbsgaming.win</a></sub>
+</p>
