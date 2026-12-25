@@ -14,6 +14,7 @@
 </p>
 
 <p align="center">
+  <a href="https://testflight.apple.com/join/xCueWxv3"><img src="docs/readme/btn-testflight.svg" width="270" alt="TestFlight"></a>
   <a href="https://github.com/TheBlackSide243/quaderno-appunti-ios/releases/latest"><img src="docs/readme/btn-download.svg" width="270" alt="Download .ipa"></a>
 </p>
 
@@ -150,6 +151,12 @@ La sincronizzazione iCloud automatica di Apple richiede un account sviluppatore 
 non funziona con le app installate con Feather o Sideloadly; una cartella scelta in File invece
 funziona sempre. I quaderni restano comunque anche sul dispositivo, in
 *File → Sul mio iPhone → Quaderno Appunti → Quaderni*.
+
+## Installare
+
+- **TestFlight**: [link di invito](https://testflight.apple.com/join/xCueWxv3). Apri il link dall'iPhone o dall'iPad, installa TestFlight se non ce l'hai e tocca *Accetta*: l'app si aggiorna da sola.
+- **Feather / AltStore / Sideloadly**: `Quaderno-Appunti-<versione>-unsigned.ipa` nelle [release](../../releases), oppure la sorgente Feather
+  `https://raw.githubusercontent.com/TheBlackSide243/feather-repo/main/apps.json`.
 
 ## Compilare
 
